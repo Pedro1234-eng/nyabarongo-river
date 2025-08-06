@@ -1,0 +1,29 @@
+<script type="importmap">
+  {
+    "imports": {
+      "@google/genai": "https://esm.sh/@google/genai@^0.7.0"
+    }
+  }
+</script>
+<div id="root">
+  <div id="tour-container">
+    <div id="tour-header">
+      <h1 id="tour-title">Nyabarongo River Virtual Tour</h1>
+      <p id="tour-progress"></p>
+    </div>
+    <div id="tour-controls"></div>
+  </div>
+  <div id="map">
+    <iframe
+      id="embed-map"
+      width="600"
+      height="450"
+      style="border: 0"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+  <div id="caption" class="hidden"></div>
+</div><link rel="stylesheet" href="/index.css">
+<script type="module" src="/index.tsx"></script>
